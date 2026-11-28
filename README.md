@@ -44,8 +44,8 @@ The list, with each license, is in [docs/games.md](docs/games.md).
   games row once you've played.
 - **A page for every game** with its description, a Play button, Edit, and your
   saves for that game.
-- **Play as a guest.** No account needed: EmulatorJS starts the game right in
-  the tab, served from our own server rather than a public CDN.
+- **Browse without an account, sign in to play.** EmulatorJS starts the game
+  right in the tab, served from our own server rather than a public CDN.
 - **Add, edit and delete games** from the browser.
 - **Keyboard shortcuts** everywhere, shown in the hint bar at the bottom.
 
