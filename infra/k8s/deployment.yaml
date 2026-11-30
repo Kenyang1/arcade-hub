@@ -46,6 +46,11 @@ spec:
                 secretKeyRef:
                   name: arcade-secrets
                   key: JWT_SIGNING_KEY
+            - name: GEMINI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: arcade-secrets
+                  key: GEMINI_API_KEY
 
           # /api/health answers 200 once the server listens (it reports MongoDB
           # separately), so a pod that's starting or stopping gets no requests.
