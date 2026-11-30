@@ -96,9 +96,10 @@ captured during a session the caller owns.
   frame and `uploadSave` sends it. **`api.ts` signature change** (`uploadSave`
   takes the frame). (`web/src/lib/api.ts`, `web/src/pages/PlayPage.tsx`) Done on
   `fix/save-ai-label`: a failed capture still saves, without a label.
-- [ ] **Kubernetes Secret (M4), Khoi.** Add `GEMINI_API_KEY` to
+- [x] **Kubernetes Secret (M4), Khoi.** Add `GEMINI_API_KEY` to
   `arcade-secrets` and pass it to the API Deployment. The value never goes in git.
-  (`infra/k8s/deployment.yaml`)
+  (`infra/k8s/deployment.yaml`) Done in #44: the key is in `arcade-secrets` on
+  the cluster and the API Deployment reads it.
 - [ ] **Game guide (M5, week 1).** Store the readme on import, add
   `POST /api/games/{id}/guide`, and add a keyboard-usable guide panel on the
   Play page. **Data-model change** (the game gets a `readme` field).
