@@ -42,5 +42,5 @@ export const config = {
   /** The Gemini model that reads game frames. Pick one in AI Studio that takes images. */
   geminiModel: process.env.GEMINI_MODEL ?? 'gemini-flash-latest',
   /** How long one AI call may take before it counts as failed. */
-  aiTimeoutMs: 10000,
+  aiTimeoutMs: 60000,
 }
